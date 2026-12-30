@@ -1,0 +1,22 @@
+model:
+  source_weather_mode: weather
+  advection_weather_mode: weather
+  mem_num: 16
+  mem_dim: 64
+  tau: 3
+  interval_hours: 3
+  advection_mode: binary_reachability
+  maa_hidden: 96
+  source_hidden: 64
+  decoder_mlp_hidden: 0
+  maa_activation: gelu
+  maa_norm: none
+  source_norm: none
+  horizon: 24
+train:
+  seed: 2024
+  batch_size: 64
+  epochs: 100
+  patience: 10
+  lr: 0.005
+  huber_delta: 1.0
